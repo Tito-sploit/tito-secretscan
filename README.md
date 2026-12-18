@@ -1,5 +1,7 @@
 # Tito SecretScan
 
+[![tests](https://github.com/Tito-sploit/tito-secretscan/actions/workflows/tests.yml/badge.svg)](https://github.com/Tito-sploit/tito-secretscan/actions/workflows/tests.yml)
+
 A repository secret scanner written with the Python standard library. It looks for leaked API keys, access tokens, private keys and passwords in a codebase and reports them with a location, a masked value and a severity, in text, JSON, SARIF, CSV or Markdown.
 
 It is built for two jobs: checking a repository before it goes public, and answering "what leaked?" after one already did. The second job needs git history, so `--git-history` scans every line ever committed, not just the files as they are today.
